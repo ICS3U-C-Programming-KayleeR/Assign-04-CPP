@@ -20,13 +20,13 @@ int main() {
 
     // get user input for number range
     std::cout <<"Enter the first number: ";
-    std::cin >>userNum1;
+    std::cin >> userNum1;
 
     std::cout <<"Enter the second number: ";
-    std::cin >>userNum2;
+    std::cin >> userNum2;
 
     // check if user input is valid
-    try{
+    try {
         userInt1 = std::stoi(userNum1);
         userFl1 = std::stof(userNum1);
 
@@ -35,7 +35,7 @@ int main() {
 
         if (userInt1 != userFl1 || userInt2 != userFl2) {
             std::cout <<"Integer inputs must be whole numbers\n";
-        }else if (userInt1 <= 0 || userInt2 <= 0) {
+        } else if (userInt1 <= 0 || userInt2 <= 0) {
             std::cout <<"Integer inputs must be positive whole numbers\n";
         } else {
             if (userInt1 > userInt2) {
@@ -63,7 +63,8 @@ int main() {
         std::cout << "\n";
 
         if (count == 0) {
-            std::cout <<"There are no perfect numbers between" <<userInt1 <<" and "; 
+            std::cout <<"There are no perfect numbers between";
+            std::cout <<userInt1 <<" and ";
             std::cout <<userInt2;
         }
     }
